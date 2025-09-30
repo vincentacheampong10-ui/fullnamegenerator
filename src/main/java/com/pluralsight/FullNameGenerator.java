@@ -6,21 +6,28 @@ public class FullNameGenerator {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
+        nameInput(scanner);
+    }
+
+    private static void nameInput(Scanner scanner) {
         System.out.print("Enter your first name:");
         String firstName= scanner.nextLine();
+        firstName=firstName.trim();
 
         System.out.print("Enter your middle name (PRESS ENTER TO SKIP): ");
         String middleName= scanner.nextLine();
+        middleName=middleName.trim();
 
         System.out.print("Enter your last name:");
         String lastName= scanner.nextLine();
+        lastName=lastName.trim();
 
         System.out.print("Enter your suffix (PRESS ENTER TO SKIP):");
         String suffix= scanner.nextLine();
+        suffix=suffix.trim();
 
         stringfullname(middleName, suffix, firstName, lastName);
     }
-
 
 
     private static void stringfullname(String middleName, String suffix, String firstName, String lastName) {
